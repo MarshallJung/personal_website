@@ -1,5 +1,33 @@
 [
   {
+    "title": "Cracked!",
+    "slug": "2026-12-07-cracked",
+    "date": "2026-12-07",
+    "description": "By now, you’ve probably heard some scary version of a coming disaster in AI security and encryption. Right after my last newsletter went to press, Anthropic published four theoretical papers on a theoretical quantum improvement...",
+    "coverImage": "/images/blog/2026-12-07-cracked/image-01.png",
+    "tags": [
+      "AI Security & Safety",
+      "Motorsport & Engineering",
+      "Context, Memory & Knowledge Management"
+    ],
+    "readTime": "6 min read",
+    "file": "content/blog/2026-12-07-cracked.md"
+  },
+  {
+    "title": "A Jagged Frontier",
+    "slug": "2026-11-30-a-jagged-frontier",
+    "date": "2026-11-30",
+    "description": "This week’s newsletter centers on a theme: AI capabilities and the jagged frontier. In certain spaces, AI has proven to reach what most would call super intelligence, while still lagging woefully behind in others...",
+    "coverImage": "/images/blog/2026-11-30-a-jagged-frontier/image-01.png",
+    "tags": [
+      "Reasoning Models & RL",
+      "AI Coding & Developer Tools",
+      "Enterprise AI Adoption & ROI"
+    ],
+    "readTime": "4 min read",
+    "file": "content/blog/2026-11-30-a-jagged-frontier.md"
+  },
+  {
     "title": "Proving Race-Car Suspension Math",
     "subtitle": "How Complex Is Race-Car Suspension Math — And How Do You Make It Error-Free?",
     "slug": "2026-11-25-paddock-kinematics-math-and-lean4-verification",
@@ -15,6 +43,20 @@
     ],
     "readTime": "15 min read",
     "file": "content/blog/2026-11-25-paddock-kinematics-math-and-lean4-verification.md"
+  },
+  {
+    "title": "Growing Pains",
+    "slug": "2026-11-23-growing-pains",
+    "date": "2026-11-23",
+    "description": "Over the past ten days or so, many of our complex digital systems have started to stutter, short out, and crash. We have seen outages across Microsoft products, the FAA's flight control systems...",
+    "coverImage": "/images/blog/2026-11-23-growing-pains/image-01.png",
+    "tags": [
+      "AI Security & Safety",
+      "AI Economics & Infrastructure",
+      "Frontier Labs & Model Releases"
+    ],
+    "readTime": "9 min read",
+    "file": "content/blog/2026-11-23-growing-pains.md"
   },
   {
     "title": "Where We Fit",
